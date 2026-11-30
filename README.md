@@ -1,4 +1,5 @@
 # 🧠 DocuMind AI — Local-First Offline Document Assistant
+[![Live Demo](https://shields.io🚀_Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge)](https://documind-offline-assistant-2sg7eq6xcwazeezgmfecvd.streamlit.app/)
 
 **DocuMind AI** is a privacy-first Retrieval-Augmented Generation (RAG) document assistant built with **FastAPI**, **Streamlit**, **SQLite**, **ChromaDB**, **Sentence Transformers**, and **Ollama**. 
 
